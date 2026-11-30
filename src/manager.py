@@ -68,7 +68,7 @@ class Manager:
         for tenant in self.tenants.values():
             if tenant.apartment not in self.apartments:
                 return False
-        return False
+        return True
 
     def get_apartment(self, apartment_key: str) -> Apartment | None:
         """Get an apartment by its key."""
