@@ -1,8 +1,9 @@
 import time
+
 import pytest
 
-from src.models import Apartment, Tenant, Parameters
 from src.manager import Manager
+from src.models import Apartment, Parameters, Tenant
 
 
 def _create_n_apartments(n: int) -> dict:

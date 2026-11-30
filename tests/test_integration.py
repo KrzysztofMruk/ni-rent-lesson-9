@@ -1,6 +1,5 @@
-from src.models import Apartment, ApartmentEvent
 from src.manager import Manager
-from src.models import Parameters
+from src.models import Apartment, ApartmentEvent, Parameters
 
 
 def test_load_data():
@@ -39,7 +38,7 @@ def test_apartment_events():
     
     for event in manager.apartment_events:
         event: ApartmentEvent
-        assert event.apartment in manager.apartments.keys()
+        assert event.apartment in manager.apartments
     
     events = manager.generate_apartment_events_report('apart-polanka')
     for event in events:

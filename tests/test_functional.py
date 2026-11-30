@@ -1,5 +1,12 @@
-from src.models import Bill, Parameters, TenantBlacklistEntry, TenantSettlement, ApartmentSettlement, Transfer
 from src.manager import Manager
+from src.models import (
+    ApartmentSettlement,
+    Bill,
+    Parameters,
+    TenantBlacklistEntry,
+    TenantSettlement,
+    Transfer,
+)
 
 
 def test_settlement_due_between_tanants_and_apartment():

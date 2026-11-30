@@ -2,19 +2,19 @@
 Manager class for handling apartment management operations.
 """
 
-from typing import List
 from datetime import datetime
+from typing import List
 
 from src.models import (
     Apartment,
+    ApartmentEvent,
+    ApartmentSettlement,
     Bill,
     Parameters,
     Tenant,
-    ApartmentEvent,
     TenantBlacklistEntry,
     TenantSettlement,
     Transfer,
-    ApartmentSettlement,
 )
 
 

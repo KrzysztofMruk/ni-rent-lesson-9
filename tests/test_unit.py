@@ -1,6 +1,6 @@
 import pytest
-
 from pydantic import ValidationError
+
 from src.models import Apartment, Tenant
 
 
@@ -42,7 +42,7 @@ def test_apartment_from_dict():
 
     data['area_m2'] = "25m2" # Invalid field
     with pytest.raises(ValidationError):
-        wrong_apartment = Apartment(**data)
+        Apartment(**data)
 
 def test_tenant_fields():
     tenant = Tenant(
@@ -83,4 +83,4 @@ def test_tenant_from_dict():
 
     with pytest.raises(ValidationError):
         data['rent_pln'] = "1500PLN" # Invalid field
-        wrong_tenant = Tenant(**data)
+        Tenant(**data)

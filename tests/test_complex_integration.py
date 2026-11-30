@@ -1,8 +1,7 @@
 import pytest
 
 from src.manager import Manager
-from src.models import Parameters, ApartmentSettlement, TenantSettlement
-from src.models import Bill
+from src.models import ApartmentSettlement, Bill, Parameters, TenantSettlement
 
 
 def test_apartment_costs():
